@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Greenden</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        /* Reveal animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: all 0.8s ease;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+
+<body class="bg-white dark:bg-gray-900 dark:text-white transition duration-500">
+
+    <!-- NAVBAR -->
+    <nav class="p-4 bg-green-100 dark:bg-gray-800 flex justify-between items-center shadow-lg sticky top-0 z-50">
+        <h1 class="text-2xl font-bold">
+            <span class="text-green-700 dark:text-green-500">GREEN</span>DEN
+        </h1>
+
+        <div class="flex items-center gap-5">
+            <button onclick="toggleDarkMode()" class="border px-3 py-1 rounded-full">🌙</button>
+
+            <svg onclick="openMenu()" xmlns="http://www.w3.org/2000/svg"
+                class="w-7 cursor-pointer md:hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+
+            <ul class="hidden md:flex gap-6">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="Product.html">Products</a></li>
+                <li><a href="Contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div id="mobileMenu"
+        class="fixed top-0 right-[-100%] w-64 h-full bg-green-100 dark:bg-gray-800 p-6 transition-all duration-500 z-50">
+        <button onclick="closeMenu()" class="mb-6 text-xl">✖</button>
+        <ul class="flex flex-col gap-6">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="Product.html">Products</a></li>
+            <li><a href="Contact.html">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- HERO -->
+    <section class="relative w-full h-[300px] overflow-hidden">
+        <div class="absolute inset-0">
+            <img src="./images/bg green images.webp" alt="Plants" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-gray-800 bg-opacity-70"></div>
+        </div>
+
+        <div class="relative z-10 flex flex-col justify-center items-center h-full text-center text-white px-6">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">
+                <span class="text-green-400">Green Plants</span> for Your Interior
+            </h1>
+            <p class="mb-6 text-lg">Natural & Artificial Plants</p>
+
+            <div class="flex gap-4">
+                <a href="Product.html">
+                    <button class="bg-black px-6 py-2 rounded-full hover:bg-green-600 transition">
+                        Shop Now
+                    </button>
+                </a>
+                <a href="https://www.youtube.com/shorts/UaXmwZenmnA">
+                    <button class="border border-white px-6 py-2 rounded-full hover:bg-green-900 transition">
+                        Watch Video
+                    </button>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="text-center">
+        <h1 class="font-bold text-3xl mt-5">About Us</h1>
+        <p>This site is for those who admire the beauty and harmony of nature</p>
+    </section>
+
+    <!-- BEST SELLERS -->
+    <section class="p-8 bg-gray-100 dark:bg-gray-800 reveal">
+        <h1 class="text-3xl font-bold text-center mb-6">Best Sellers</h1>
+         <div class="grid grid-cols-2 md:grid-cols-4 gap-6 justify-items-center">
+
+            <div class="bg-white dark:bg-gray-700 p-6 rounded-xl shadow hover:shadow-2xl cursor-pointer">
+                <img src="./images/Snake Plant(bestseller).png" class="rounded-xl">
+                <h2 class="font-semibold mt-2">Snake Plant</h2>
+                <p class="text-green-600 font-bold">$90</p>
+            </div>
+
+            <div class="bg-white dark:bg-gray-700 p-6 rounded-xl shadow hover:shadow-2xl cursor-pointer">
+                <img src="./images/Peace Lily (Product).png" class="rounded-xl">
+                <h2 class="font-semibold mt-2">Peace Lily</h2>
+                <p class="text-green-600 font-bold">$100</p>
+            </div>
+
+            <div class="bg-white dark:bg-gray-700 p-6 rounded-xl shadow hover:shadow-2xl cursor-pointer">
+                <img src="./images/Dumb Cane(Product).png" class="rounded-xl">
+                <h2 class="font-semibold mt-2">Dumb Cane</h2>
+                <p class="text-green-600 font-bold">$150</p>
+            </div>
+
+            <div class="bg-white dark:bg-gray-700 p-6 rounded-xl shadow hover:shadow-2xl cursor-pointer">
+                <img src="./images/Chinese Money Plant (bestseller).jpg" class="rounded-xl">
+                <h2 class="font-semibold mt-2">Chinese Money Plant</h2>
+                <p class="text-green-600 font-bold">$180</p>
+            </div>
+
+            <div class="bg-white dark:bg-gray-700 p-6 rounded-xl shadow hover:shadow-2xl cursor-pointer">
+                <img src="./images/Pinstripe Calathea(bestseller).png" class="rounded-xl">
+                <h2 class="font-semibold mt-2">Pinstripe Calathea</h2>
+                <p class="text-green-600 font-bold">$190</p>
+            </div>
+
+            <div class="bg-white dark:bg-gray-700 p-6 rounded-xl shadow hover:shadow-2xl cursor-pointer">
+                <img src="./images/Golden Pothos (Product).png" class="rounded-xl">
+                <h2 class="font-semibold mt-2">Golden Pothos</h2>
+                <p class="text-green-600 font-bold">$200</p>
+            </div>
+
+            <div class="bg-white dark:bg-gray-700 p-6 rounded-xl shadow hover:shadow-2xl cursor-pointer">
+                <img src="./images/Dragon Tree(Product).png" class="rounded-xl">
+                <h2 class="font-semibold mt-2">Dragon Tree</h2>
+                <p class="text-green-600 font-bold">$250</p>
+            </div>
+
+            <div class="bg-white dark:bg-gray-700 p-6 rounded-xl shadow hover:shadow-2xl cursor-pointer">
+                <img src="./images/Arrowhead Plant(Product).png" class="rounded-xl">
+                <h2 class="font-semibold mt-2">Arrowhead Plant</h2>
+                <p class="text-green-600 font-bold">$280</p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- REVIEWS -->
+    <section class="p-8 reveal">
+        <h1 class="text-3xl font-bold text-center mb-6">Customer Reviews</h1>
+            <div class="max-w-3xl mx-auto flex flex-col gap-6">
+            <div class="bg-green-900 p-6 rounded-xl text-white">
+                <p class="text-yellow-300 font-bold">KRIS</p>
+                <p>★★★★★</p>
+                <p>“Beautiful and healthy plants. Packaging was perfect and delivery was quick.
+                    The plants looked exactly like the pictures.
+                    Very fresh and well maintained.
+                    Highly recommend Greenden!”</p>
+
+            </div>
+
+            <div class="bg-green-900 p-6 rounded-xl text-white">
+                <p class="text-yellow-300 font-bold">SHAH</p>
+                <p>★★★★★</p>
+                <p>“Premium-quality plants at budget-friendly prices.
+Ordering was quick and delivery was seamless.
+The plants looked even better than expected.
+Highly satisfied with my Greenden purchase.”</p>
+
+            </div>
+
+            <div class="bg-green-900 p-6 rounded-xl text-white">
+                <p class="text-yellow-300 font-bold">PRABHA</p>
+                <p>★★★★★</p>
+                <p>“High-quality plants at reasonable prices.
+Ordering was simple and delivery was smooth and quick.
+The plant quality went beyond what I expected.
+Extremely happy with my purchase from Greenden.”</p>
+
+            </div>
+        </div>
+
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="text-center">
+        <h1 class="text-3xl font-bold mt-5">Join our Newsletter</h1>
+        <p>Signup for exclusive discounts and updates</p>
+        <input type="email" class="border border-black p-
+ <br>
+        <button class="bg-black text-white p-3 m-1 underline">Subscribe</button>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-green-900 dark:bg-gray-800 text-white p-6 text-center">
+        <h1 class="text-2xl font-bold">Greenden</h1>
+        <p class="text-sm text-gray-300 mt-2">© 2026 Greenden. All rights reserved.</p>
+    </footer>
+
+    <!-- SCRIPT -->
+    <script>
+        tailwind.config = { darkMode: 'class' }
+        document.addEventListener("DOMContentLoaded", function () {
+            // Check if alert has already been shown in this session
+            if (!sessionStorage.getItem("alertShown")) {
+                alert("Click on Dark mode for best Experience!!!");
+                sessionStorage.setItem("alertShown", "true"); // Mark it as shown
+            }
+        });
+
+        function openMenu() {
+            document.getElementById("mobileMenu").style.right = "0";
+        }
+        function closeMenu() {
+            document.getElementById("mobileMenu").style.right = "-100%";
+        }
+        function toggleDarkMode() {
+            document.documentElement.classList.toggle("dark");
+        }
+        /* ---------- DARK MODE GLOBAL ---------- */
+        document.addEventListener("DOMContentLoaded", () => {
+            const theme = localStorage.getItem("theme");
+            const btn = document.querySelector("button[onclick='toggleDarkMode()']");
+
+            if (theme === "dark") {
+                document.documentElement.classList.add("dark");
+                btn.innerText = "☀️";
+            } else {
+                btn.innerText = "🌙";
+            }
+        });
+
+        function toggleDarkMode() {
+            const html = document.documentElement;
+            const btn = document.querySelector("button[onclick='toggleDarkMode()']");
+
+            html.classList.toggle("dark");
+
+            if (html.classList.contains("dark")) {
+                localStorage.setItem("theme", "dark");
+                btn.innerText = "☀️";
+            } else {
+                localStorage.setItem("theme", "light");
+                btn.innerText = "🌙";
+            }
+        }
+
+        window.addEventListener("scroll", () => {
+            document.querySelectorAll(".reveal").forEach(el => {
+                if (el.getBoundingClientRect().top < window.innerHeight - 100) {
+                    el.classList.add("active");
+                }
+            });
+        });
+    </script>
+
+</body>
+
+</html>
